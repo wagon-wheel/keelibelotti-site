@@ -22,4 +22,39 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       that has caught my attention.
     </p>
   </article>
+  <figure class="about-illustration">
+    <img
+      src="/fort-greene-brownstones.svg"
+      alt="Line drawing of a row of Brooklyn brownstones with stoops and street trees"
+      width="720"
+      height="346"
+    />
+    <figcaption>Fort Greene, Brooklyn</figcaption>
+  </figure>
 </BaseLayout>
+
+<style>
+  .about-illustration {
+    margin: var(--space-lg) 0 0;
+    color: var(--color-text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about-illustration img {
+    display: block;
+    width: 100%;
+    height: auto;
+    opacity: 0.72;
+  }
+
+  .about-illustration figcaption {
+    width: 100%;
+    margin-top: var(--space-xs);
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    font-style: italic;
+    text-align: center;
+  }
+</style>
